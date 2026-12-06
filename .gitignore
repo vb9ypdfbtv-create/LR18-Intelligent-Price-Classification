@@ -1,7 +1,15 @@
+
+# системные файлы macOS
 .DS_Store
-/docs
-.DS_Store
-/docs
-docs/Презентация/.DS_Store
-.DS_Store
-docs/.DS_Store
+
+# временные файлы Python
+__pycache__/
+*.py[cod]
+
+# виртуальное окружение
+.venv/
+venv/
+
+# временные файлы Jupyter
+.ipynb_checkpoints/
+
